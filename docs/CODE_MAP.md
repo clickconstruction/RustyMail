@@ -220,7 +220,7 @@ plain TypeScript ones.
 | `Sources/RustyMail/` | The SwiftUI app: `RustyMailApp`, `AppModel` (shared state), `MainView`, `DashboardWebView`, `SettingsView`, `MicrosoftSettingsView`, `TriageView` |
 | `Tests/RustyMailShellTests/` | `swift test` |
 | `scripts/` | `build-app.sh`, `install-app.sh`, `release.sh`, `make-icon.swift` |
-| `microsoft-client-id` | The Microsoft app registration this repository's builds sign in through |
+| `microsoft-client-id` | Not in the repository: an optional local file holding the client ID of a Microsoft app registration, which `build-app.sh` puts into the app unless `MICROSOFT_CLIENT_ID` is set |
 
 ## Other documents
 
