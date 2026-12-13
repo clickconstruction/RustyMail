@@ -5,7 +5,7 @@ import Foundation
 public enum AppInfo {
     public static let nameKey = "CFBundleName"
     /// Used when the program runs outside its bundle (tests, `swift run`).
-    public static let fallbackName = "RustyMail"
+    public static let fallbackName = "Local Mail"
 
     public static func name(bundle: Bundle = .main) -> String {
         (bundle.object(forInfoDictionaryKey: nameKey) as? String) ?? fallbackName

@@ -82,7 +82,7 @@ final class ServerEnvironmentTests: XCTestCase {
         XCTAssertEqual(made["RUSTYMAIL_API_KEY"], "KEY", "the app's key, not one left in its own environment")
         XCTAssertEqual(made["ENCRYPTION_MASTER_KEY"], "ENC")
         XCTAssertEqual(made["DASHBOARD_PATH"], paths.dashboard.path)
-        XCTAssertEqual(made["FOLLOW_UP_LINK_PREFIX"], "rustymail://entry/", "cards link back to the app")
+        XCTAssertEqual(made["FOLLOW_UP_LINK_PREFIX"], "localmail://entry/", "cards link back to the app")
         XCTAssertEqual(made["HOME"], "/Users/someone")
         XCTAssertNil(made["IMAP_HOST"], "nothing else leaks in from the app's environment")
     }
@@ -166,7 +166,7 @@ final class AppInfoTests: XCTestCase {
         try FileManager.default.createDirectory(at: folder, withIntermediateDirectories: true)
         addTeardownBlock { try? FileManager.default.removeItem(at: folder) }
         let bare = try XCTUnwrap(Bundle(url: folder))
-        XCTAssertEqual(AppInfo.name(bundle: bare), "RustyMail")
+        XCTAssertEqual(AppInfo.name(bundle: bare), "Local Mail")
     }
 }
 
@@ -175,13 +175,13 @@ final class ClaudeSetupTests: XCTestCase {
 
     func testTheCommandRegistersTheServerOverHTTPWithTheKey() {
         XCTAssertEqual(ClaudeSetup.command(mcpURL: mcp, apiKey: "KEY"),
-                       "claude mcp add --transport http --scope user rustymail 'http://127.0.0.1:9555/mcp'"
+                       "claude mcp add --transport http --scope user local-mail 'http://127.0.0.1:9555/mcp'"
                         + " --header \"Authorization: Bearer KEY\"")
     }
 
     func testTheAssistantToolsAreASeparateServer() {
         let command = ClaudeSetup.command(mcpURL: mcp, apiKey: "KEY", highLevel: true)
-        XCTAssertTrue(command.contains(" rustymail-assistant 'http://127.0.0.1:9555/mcp?variant=high-level' "))
+        XCTAssertTrue(command.contains(" local-mail-assistant 'http://127.0.0.1:9555/mcp?variant=high-level' "))
     }
 }
 

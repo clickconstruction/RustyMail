@@ -1,4 +1,4 @@
-# RustyMail for Mac
+# Local Mail (RustyMail for Mac)
 
 An optional Mac app around the RustyMail server: open it and the dashboard is there,
 already signed in. No terminal, PM2 or `.env` file. Nothing outside `macos/` depends on it.
@@ -70,7 +70,7 @@ Microsoft → **Use my own Microsoft registration**), makes one once:
    (`http://localhost:9467/api/dashboard/oauth/callback/microsoft` on the default port)
    in the custom field and select **Configure**. Microsoft takes one address under one
    platform only ("Redirect URIs must have distinct values").
-4. In RustyMail, Settings → Microsoft: enter the client ID, then **Apply and Restart**.
+4. In Local Mail, Settings → Microsoft: enter the client ID, then **Apply and Restart**.
 
 A registration whose redirect URI is under **Web** works too, but needs a client secret
 (**Certificates & secrets › New client secret**, at most 24 months) pasted into the same
