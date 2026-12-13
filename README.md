@@ -389,6 +389,7 @@ for the project's conventions.
 
 More documentation:
 
+- [Code map](docs/CODE_MAP.md): where each part of the code is, and which file to open to change what
 - [Local models](docs/LOCAL_MODELS.md): which model does what, Ollama or model_serve
 - [MCP account tools](docs/ACCOUNT_TOOLS_QUICKSTART.md)
 - [Profiling](docs/PROFILING.md)

@@ -10,6 +10,8 @@ DO NOT BE LAZY. NEVER BE LAZY. IF THERE IS A BUG FIND THE ROOT CAUSE AND FIX IT.
 
 ## Working with This Repository
 
+Start with `docs/CODE_MAP.md`: it says where each part of the code is and which file to open to change what. When you add, split or remove a folder, update its line there in the same change.
+
 Don't ever just code "off the top of your head" -- use the mcp servers to get the context and code visibility.
 Don't assume something is working if you aren't directly testing it yourself.
 Don't assume something is building if you haven't directly built it yourself!
