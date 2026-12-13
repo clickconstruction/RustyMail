@@ -227,7 +227,6 @@ plain TypeScript ones.
 | Document | Use it for |
 |---|---|
 | `README.md` | What the product does, installing, running, the tool list |
-| `SINGLE_APP_PLAN.md` | The Mac app's current state ("Pick up here") and the plan behind it |
 | `macos/README.md` | Using and building the Mac app, Microsoft accounts |
 | `docs/LOCAL_MODELS.md` | Which model does what |
 | `docs/PROFILING.md`, `docs/MEMORY_LEAK_ANALYSIS.md` | Measuring memory, and the leak fixed in October 2026 |
